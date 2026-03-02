@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mujeres que Programan el Futuro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- inicio: lo primero que ves -->
+  <header id="inicio" class="inicio">
+    <div class="inicio-fondo"></div>
+    <div class="inicio-contenido">
+      <h1><span class="emoji">💜</span> Mujeres que Programan el Futuro</h1>
+      <p class="inicio-subtitulo">Un proyecto de la carrera — acá te cuento de mujeres que le entraron a la tecnología desde antes que fuera moda.</p>
+      <div class="inicio-imagen">
+        <div class="inicio-ilustracion" aria-hidden="true"></div>
+      </div>
+      <a href="#mujeres" class="boton boton-principal">Descubre más</a>
+      <div class="inicio-explicacion">
+        <p>Esta página la armé con <strong>HTML</strong> (la estructura), <strong>CSS</strong> (para que se vea bonito) y <strong>JavaScript</strong> (para que los botones y las tarjetas hagan algo). En informática te enseñan a hacer esto desde cero.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- mujeres: tarjetas que al dar clic se voltean (eso es JS) -->
+    <section id="mujeres" class="seccion seccion-mujeres">
+      <h2>Mujeres en la Tecnología</h2>
+      <p class="seccion-intro">Dale clic a cada tarjeta para ver quién es cada una.</p>
+
+      <div class="explicacion-tec">
+        <h3>¿Cómo funciona esta página? (en corto)</h3>
+        <div class="tarjetas-tec">
+          <div class="tarjeta-tec">
+            <span class="icono-tec">📄</span>
+            <h4>HTML</h4>
+            <p>Es el esqueleto: dónde va el título, el párrafo, el botón. Sin HTML no hay nada que pintar.</p>
+          </div>
+          <div class="tarjeta-tec">
+            <span class="icono-tec">🎨</span>
+            <h4>CSS</h4>
+            <p>Todo lo que se ve: colores, tamaño de letra, que las tarjetas tengan bordes redondos. Es el “diseño”.</p>
+          </div>
+          <div class="tarjeta-tec">
+            <span class="icono-tec">⚡</span>
+            <h4>JavaScript</h4>
+            <p>Lo que hace que al dar clic pase algo (que se voltee la tarjeta, que cambie el texto, etc). La parte “viva”.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="rejilla-tarjetas">
+        <article class="tarjeta" data-woman="ada" tabindex="0">
+          <div class="tarjeta-frente">
+            <div class="tarjeta-avatar ada"></div>
+            <h3>Ada Lovelace</h3>
+            <p>1815 – 1852</p>
+            <span class="tarjeta-pista">Dale clic</span>
+          </div>
+          <div class="tarjeta-dorso">
+            <h3>Ada Lovelace</h3>
+            <p>Se le considera la primera en “programar” algo: trabajó con la máquina analítica de Babbage y escribió instrucciones para que la máquina hiciera cálculos. Básicamente el primer algoritmo.</p>
+            <button class="tarjeta-cerrar" aria-label="Cerrar">×</button>
+          </div>
+        </article>
+
+        <article class="tarjeta" data-woman="grace" tabindex="0">
+          <div class="tarjeta-frente">
+            <div class="tarjeta-avatar grace"></div>
+            <h3>Grace Hopper</h3>
+            <p>1906 – 1992</p>
+            <span class="tarjeta-pista">Dale clic</span>
+          </div>
+          <div class="tarjeta-dorso">
+            <h3>Grace Hopper</h3>
+            <p>Inventó el compilador (algo que traduce código a algo que la compu entiende) y participó en crear COBOL. Una de las más importantes en la historia de la programación.</p>
+            <button class="tarjeta-cerrar" aria-label="Cerrar">×</button>
+          </div>
+        </article>
+
+        <article class="tarjeta" data-woman="margaret" tabindex="0">
+          <div class="tarjeta-frente">
+            <div class="tarjeta-avatar margaret"></div>
+            <h3>Margaret Hamilton</h3>
+            <p>1936 – presente</p>
+            <span class="tarjeta-pista">Dale clic</span>
+          </div>
+          <div class="tarjeta-dorso">
+            <h3>Margaret Hamilton</h3>
+            <p>Estuvo al frente del software del Apollo 11 (el que llegó a la Luna). A ella se le atribuye el término “ingeniería de software”. Sin su equipo, el alunizaje no hubiera sido posible.</p>
+            <button class="tarjeta-cerrar" aria-label="Cerrar">×</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- qué vemos en la carrera -->
+    <section id="carrera" class="seccion seccion-carrera">
+      <h2>¿Qué hace la carrera de Informática?</h2>
+      <div class="rejilla-carrera">
+        <div class="item-carrera">
+          <span class="icono-carrera">💻</span>
+          <h4>Programación</h4>
+          <p>Crear programas, páginas web, apps. Lo que usas todos los días alguien lo programó.</p>
+        </div>
+        <div class="item-carrera">
+          <span class="icono-carrera">🔐</span>
+          <h4>Ciberseguridad</h4>
+          <p>Proteger datos y sistemas. No es solo “diseño”, también vemos cómo no te hackeen.</p>
+        </div>
+        <div class="item-carrera">
+          <span class="icono-carrera">🤖</span>
+          <h4>Más cosas</h4>
+          <p>Bases de datos, redes, hasta temas de IA. Hay de todo según qué te guste.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- acá está lo interactivo: todo con JavaScript -->
+    <section id="interactivo" class="seccion seccion-interactiva">
+      <h2>Prueba tú misma</h2>
+
+      <!-- contraseña: un input + JS que lee lo que escribes y pone débil/media/fuerte -->
+      <div class="bloque-interactivo">
+        <h3>🔐 ¿Tu contraseña es segura?</h3>
+        <p class="bloque-descripcion">Escribe una y te digo si está débil, media o fuerte (según longitud, mayúsculas, números, etc).</p>
+        <div class="caja-contrasena">
+          <input type="password" id="password-input" placeholder="Escribe tu contraseña..." autocomplete="off">
+          <div id="password-result" class="resultado-contrasena" aria-live="polite"></div>
+        </div>
+        <p class="bloque-nota">En la carrera también vemos ciberseguridad, no solo diseño.</p>
+      </div>
+
+      <!-- test: botones que guardan tu respuesta y al final suman y muestran un mensaje -->
+      <div class="bloque-interactivo">
+        <h3>🧠 ¿Podrías ser parte de informática?</h3>
+        <p class="bloque-descripcion">Responde las 3 y al final te digo si suenas a perfil (es solo por diversión).</p>
+        <div class="caja-test">
+          <div id="quiz-questions">
+            <div class="pregunta-test" data-q="0">
+              <p>¿Te gusta resolver problemas?</p>
+              <div class="opciones-test">
+                <button type="button" data-value="1">Sí, mucho</button>
+                <button type="button" data-value="0">A veces</button>
+                <button type="button" data-value="-1">No mucho</button>
+              </div>
+            </div>
+            <div class="pregunta-test" data-q="1">
+              <p>¿Te interesa cómo funcionan las apps y los programas?</p>
+              <div class="opciones-test">
+                <button type="button" data-value="1">Sí, me encanta</button>
+                <button type="button" data-value="0">Un poco</button>
+                <button type="button" data-value="-1">No realmente</button>
+              </div>
+            </div>
+            <div class="pregunta-test" data-q="2">
+              <p>¿Te gusta crear cosas (diseños, juegos, páginas)?</p>
+              <div class="opciones-test">
+                <button type="button" data-value="1">Sí, me encanta</button>
+                <button type="button" data-value="0">A veces</button>
+                <button type="button" data-value="-1">No mucho</button>
+              </div>
+            </div>
+          </div>
+          <div id="quiz-result" class="resultado-test" hidden></div>
+          <button type="button" id="quiz-restart" class="boton boton-secundario" hidden>Volver a intentar</button>
+        </div>
+      </div>
+
+      <!-- generador: un array de frases y un botón que elige una al azar y la muestra -->
+      <div class="bloque-interactivo">
+        <h3>🎨 Generador de mensajes</h3>
+        <p class="bloque-descripcion">Dale al botón y sale una frase al azar. Eso es JS: cambiar lo que se muestra en la página sin recargar.</p>
+        <div class="caja-mensaje">
+          <button type="button" id="message-btn" class="boton boton-principal">Generar mensaje</button>
+          <p id="message-output" class="mensaje-salida" aria-live="polite"></p>
+        </div>
+        <p class="bloque-nota">En el código tengo un listado de frases; el botón elige una al azar y la pongo en el párrafo. Nada más.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Hecho con HTML, CSS y JS — Mujeres que Programan el Futuro 💜</p>
+    <p>Creado por <strong>Sergio Salvador · 615 Informática</strong></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
